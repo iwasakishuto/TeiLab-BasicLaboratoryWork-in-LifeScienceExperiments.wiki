@@ -20,9 +20,9 @@
       <td rowspan="4">・説明<br/>・ビデオ</td>
       <td><b>[wet1]</b></td>
       <td><b>[wet2]</b></td>
-      <td><b>[dry1]</b>@演習室2</td>
-      <td><b>[dry2]</b>@演習室2</td>
-      <td><b>[dry3]</b>@演習室2</td>
+      <td><b>[dry1]</b><a href="https://github.com/iwasakishuto/TeiLab-BasicLaboratoryWork-in-LifeScienceExperiments/wiki/%E6%BC%94%E7%BF%92%E5%AE%A4">@演習室2</a></td>
+      <td><b>[dry2]</b><a href="https://github.com/iwasakishuto/TeiLab-BasicLaboratoryWork-in-LifeScienceExperiments/wiki/%E6%BC%94%E7%BF%92%E5%AE%A4">@演習室2</a></td>
+      <td><b>[dry3]</b><a href="https://github.com/iwasakishuto/TeiLab-BasicLaboratoryWork-in-LifeScienceExperiments/wiki/%E6%BC%94%E7%BF%92%E5%AE%A4">@演習室2</a></td>
       <td><b>[wet3]</b></td>
       <td><b>[dry4]</b></td>
       <td rowspan="4">データ報告会</td>
@@ -38,9 +38,9 @@
     </tr>
     <tr>
       <td rowspan="2">Group.B</td>
-      <td><b>[dry1]@演習室2</b></td>
-      <td><b>[dry2]@演習室2</b></td>
-      <td><b>[dry3]@演習室1</b></td>
+      <td><b>[dry1]<a href="https://github.com/iwasakishuto/TeiLab-BasicLaboratoryWork-in-LifeScienceExperiments/wiki/%E6%BC%94%E7%BF%92%E5%AE%A4">@演習室2</a></b></td>
+      <td><b>[dry2]<a href="https://github.com/iwasakishuto/TeiLab-BasicLaboratoryWork-in-LifeScienceExperiments/wiki/%E6%BC%94%E7%BF%92%E5%AE%A4">@演習室2</a></b></td>
+      <td><b>[dry3]<a href="https://github.com/iwasakishuto/TeiLab-BasicLaboratoryWork-in-LifeScienceExperiments/wiki/%E6%BC%94%E7%BF%92%E5%AE%A4">@演習室1</a></b></td>
       <td><b>[wet1]</b></td>
       <td><b>[wet2]</b></td>
       <td><b>[dry4]</b></td>
