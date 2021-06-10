@@ -1,1 +1,1 @@
-[![程研究室](http://ui-tei.rnai.jp/assets/images/top-200807.jpg)](http://ui-tei.rnai.jp/)
+<a href="http://ui-tei.rnai.jp/"><img width="100%" src="http://ui-tei.rnai.jp/assets/images/top-200807.jpg" alt="邸研究室"></a>
